@@ -6,7 +6,7 @@ Note that we are _not the developers of HOLLOW_ — we just forked it a long tim
 
 Only Python 2.7 is supported. You can create a virtual Python 2.7 environment, e.g., using `conda`:
 ```bash
-conda create -n hollow27 python=2.7 pip setuptools numpy
+conda create -n hollow27 python=2.7 setuptools numpy
 ```
 
 Then install the package from source
